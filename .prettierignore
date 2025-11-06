@@ -1,0 +1,14 @@
+# .prettierignore
+
+# Ignorar todos los archivos de Python (*.py) en cualquier subdirectorio
+**/*.py
+
+# Ignorar directorios generados por Django:
+**/migrations
+**/media
+**/static
+
+# Ignorar el entorno virtual
+.venv/
+
+**/templates/**
